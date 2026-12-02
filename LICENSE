@@ -1,0 +1,17 @@
+ProtoSim-Recursos — aviso de licencia
+
+La mayor parte de este contenido deriva de las bibliotecas oficiales de KiCad
+(kicad-symbols, kicad-footprints y kicad-packages3D), © los colaboradores de
+las bibliotecas de KiCad, publicadas bajo la licencia Creative Commons
+Reconocimiento-CompartirIgual 4.0 Internacional (CC-BY-SA 4.0), con la
+excepción descrita en https://www.kicad.org/libraries/license/
+
+El contenido derivado (definiciones, mallas teseladas, miniaturas y vistas)
+se distribuye bajo la misma licencia, CC-BY-SA 4.0:
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Cambios respecto a las originales: conversión al formato de ProtoSim,
+teselado de los modelos 3D, compresión LZFSE y metadatos añadidos.
+
+Una parte menor (406 modelos 3D de origen no verificado y 23 definiciones
+propias de ProtoSim) no proviene de forma verificada de KiCad.
